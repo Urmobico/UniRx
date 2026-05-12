@@ -8,7 +8,6 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Threading;
 using UniRx.InternalUtil;
-using UnityEditor;
 using UnityEngine;
 
 namespace UniRx
@@ -410,7 +409,7 @@ namespace UniRx
         static bool isQuitting = false;
 
 #if UNITY_EDITOR
-        [InitializeOnEnterPlayMode]
+        [UnityEditor.InitializeOnEnterPlayMode]
         private static void OnEnterPlayMode()
         {
             isQuitting = false;

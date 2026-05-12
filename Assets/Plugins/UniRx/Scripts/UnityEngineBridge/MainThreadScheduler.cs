@@ -3,7 +3,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Text;
 using System.Threading;
-using UnityEditor;
 using UnityEngine;
 
 namespace UniRx
@@ -25,7 +24,7 @@ namespace UniRx
 #endif
 
 #if UNITY_EDITOR
-        [InitializeOnEnterPlayMode]
+        [UnityEditor.InitializeOnEnterPlayMode]
         private static void OnEnterPlayMode()
         {
             mainThread = null;
